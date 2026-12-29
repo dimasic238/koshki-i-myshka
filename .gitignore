@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/src/
+!/docs/
+!/cats and rat.exe
+*.exe
+!/cats and rat.exe
+*.dll
+*.pdb
